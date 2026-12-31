@@ -6,6 +6,10 @@
 
 Create crisp, classroom-ready English food word search worksheets right in your browser—no design software required. **Food Word Search Generator** lets teachers, parents, and ESL instructors pick curated English food vocabulary packs or enter custom words, choose grid dimensions and difficulty directions, reshuffle letter layouts with one click, attach an optional highlighted Answer Key page, switch between four print-ready themes, and export a 100% vector PDF in US Letter or A4 format.
 
+Visit [https://printreadytool.com/tools/food-word-search-generator](https://printreadytool.com/tools/food-word-search-generator) to try out online tool.
+
+![Food Word Search Generator](https://static.printreadytool.com/tool-preview/1798699694393-6cvzjw.png)
+
 ## Key Features
 
 - **100% Vector PDF Output** — Every grid line, letter cell, food illustration, and word bank entry is built with crisp scalable vector paths and clean print typography so sheets stay razor-sharp on home printers and school copiers.
@@ -20,21 +24,21 @@ Create crisp, classroom-ready English food word search worksheets right in your 
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black-and-white classroom layout with minimalist culinary line icons | Everyday school photocopies and low-ink home printing |
-| **Sunny Kitchen** | Pro | Bright yellow outer frame with rounded white card and illustrated lasagna, sushi, and pizza artwork | Kids' worksheets, ESL classroom posters, and colorful printouts |
-| **Cafe Terracotta** | Pro | Warm linen canvas with terracotta frame, espresso ink, and coordinated bistro food artwork | Homeschool binders, culinary clubs, and warm-toned handouts |
-| **Classic Classroom** | Pro | Academic navy outer frame with rounded white card, muted gold accents, serif typography, and illustrated food artwork | Formal ESL lessons, study packets, and adult literacy worksheets |
+| Theme                 | Tier | Visual Style                                                                                                          | Best For                                                         |
+| --------------------- | ---- | --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| **Ink Saver**         | Free | Crisp black-and-white classroom layout with minimalist culinary line icons                                            | Everyday school photocopies and low-ink home printing            |
+| **Sunny Kitchen**     | Pro  | Bright yellow outer frame with rounded white card and illustrated lasagna, sushi, and pizza artwork                   | Kids' worksheets, ESL classroom posters, and colorful printouts  |
+| **Cafe Terracotta**   | Pro  | Warm linen canvas with terracotta frame, espresso ink, and coordinated bistro food artwork                            | Homeschool binders, culinary clubs, and warm-toned handouts      |
+| **Classic Classroom** | Pro  | Academic navy outer frame with rounded white card, muted gold accents, serif typography, and illustrated food artwork | Formal ESL lessons, study packets, and adult literacy worksheets |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier exports using the **Ink Saver** theme include a subtle centered `PrintReadyTool.com` footer credit; Pro members and Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -54,21 +58,27 @@ Create crisp, classroom-ready English food word search worksheets right in your 
 ## Frequently Asked Questions
 
 ### How many words can I include in a single puzzle?
+
 You can enter up to **18 words** in the **Food Word Bank**. For the default **12×9** grid, 10 to 12 everyday food words work best; if you add longer words or up to 18 words, switch to the **12×12** or **15×15** grid for extra room.
 
 ### What happens if one of my custom words does not fit in the grid?
+
 If a word is longer than the current grid or cannot find space, an inline notice appears right beneath the word box naming the skipped word so you can click **Shuffle Grid Layout** or pick a larger grid size. Only words placed inside the puzzle appear in the printed word bank.
 
 ### Does the worksheet include an Answer Key?
+
 Yes. Turn on **Include Answer Key (Page 2)** under **3. Puzzle Settings** to generate a second page highlighting every hidden word with color-coded bands that match the student worksheet on Page 1.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can switch freely to **Sunny Kitchen**, **Cafe Terracotta**, or **Classic Classroom**, customize your words, and inspect the live preview at any zoom level before choosing to download with Pro access—or switch back to **Ink Saver** for free export.
 
 ### Does the printed worksheet include a watermark?
+
 Free-tier downloads using the free **Ink Saver** theme include a small, centered `PrintReadyTool.com` credit in the footer. Upgrading to Pro removes the credit on free themes, and Pro themes never display a watermark.
 
 ### Will my custom food words be saved if I refresh the page?
+
 Yes. Your header text, custom word list, puzzle settings, paper size, and selected theme are automatically saved locally in your browser and restored when you return—privately on your device, with no account needed.
 
 ## Keywords
