@@ -1,0 +1,8 @@
+{
+  "name": "Food Word Search Generator",
+  "description": "Customize food words, grid size, directions, answer key & themes for crisp vector printable English word search worksheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
